@@ -15,6 +15,8 @@ dependencies = [
     "pydantic-ai-slim[openai,mcp]>=2.70,<3",
     "mcp>=2,<3",
     "jupyterlab-git>=0.55.0",
+    "python-dotenv>=1.2.4",
+    "nebius-serverless>=0.2.1,<0.3",
 ]
 
 [project.optional-dependencies]
