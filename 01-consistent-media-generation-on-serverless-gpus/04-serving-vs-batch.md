@@ -347,7 +347,7 @@ nebius ai job create --dry-run --name "$RUN_ID" --image "$WORKER_IMAGE" \
   --disk-size 500Gi \
   --preemptible --follows-spot-price \
   --timeout 2h --restart-policy never \
-  --volume "$BUCKET:/data:rw" \
+  --volume "$BUCKET_ID:/data:rw" \
   --container-command bash --args "-c 'python /app/batch_inference.py --kids /data/inputs/kids.csv --n 10 --out /data/runs/batch_inference/$RUN_ID --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible'"
 ```
 
