@@ -17,6 +17,7 @@ dependencies = [
     "jupyterlab-git>=0.55.0",
     "python-dotenv>=1.2.4",
     "nebius-serverless>=0.2.1,<0.3",
+    "jupyter>=1.1.1",
 ]
 
 [project.optional-dependencies]
